@@ -17,7 +17,7 @@
 - 🎯 Goal: Become a **Full-Stack AI Engineer**
 - 🚀 Exploring **Docker, Kubernetes, CI/CD, and MLOps**
 - 💬 Ask me about **React, Node.js, Express.js, MongoDB, JavaScript**
-- 🌐 Portfolio: **[ronitmexson.netlify.app](https://ronitmexson.netlify.app)**
+- 🌐 Portfolio: **[ronitmexson.netlify.app](https://ronitmesxon.xyz)**
 - 📫 Reach me at: **workwithronit.25@gmail.com**
 - ⚡ Fun Fact: **I enjoy dark humor and turning ideas into projects**
 
