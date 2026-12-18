@@ -92,9 +92,9 @@ const ronit = {
 <!-- Snake animation: appears once the "Generate snake" GitHub Action has run at least once -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ronitmexson2924/ronitmexson2924/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ronitmexson2924/ronitmexson2924/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/ronitmexson2924/ronitmexson2924/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OsirisCanCode/OsirisCanCode/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OsirisCanCode/OsirisCanCode/output/github-snake.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/OsirisCanCode/OsirisCanCod/output/github-snake-dark.svg" />
   </picture>
 </p>
 
