@@ -16,8 +16,8 @@
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ronitmexson2924&label=Profile%20Views&color=7F5AF0&style=flat-square" alt="profile views"/>
-  <img src="https://img.shields.io/github/followers/ronitmexson2924?label=Followers&style=flat-square&color=2CB67D" alt="followers"/>
+  <img src="https://komarev.com/ghpvc/?username=OsirisCanCode&label=Profile%20Views&color=7F5AF0&style=flat-square" alt="profile views"/>
+  <img src="https://img.shields.io/github/followers/OsirisCanCode?label=Followers&style=flat-square&color=2CB67D" alt="followers"/>
   <img src="https://img.shields.io/badge/Open%20to-Collabs%20%26%20Internships-2CB67D?style=flat-square" alt="open to work"/>
 </p>
 
@@ -42,11 +42,11 @@ const ronit = {
 
 | | Project | What it is | Stack |
 |:-:|---|---|---|
-| 🧠 | **[C--](https://github.com/ronitmexson2924/C--)** | My own **statically typed programming language**, with a handwritten lexer, recursive-descent parser, semantic analyzer, tree-walk interpreter, **C99 transpiler** and a web studio to run it. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
-| 📚 | **[LearnOpto](https://github.com/ronitmexson2924/LearnOpto)** | An **AI study companion** that builds personalized study plans and finds the right resources for you. | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![AI](https://img.shields.io/badge/-AI-7F5AF0?style=flat-square) |
-| 🎓 | **[exam-coach-skill](https://github.com/ronitmexson2924/exam-coach-skill)** | A **Claude skill** that turns syllabi, notes and past papers into study plans, with summaries, quizzes and progress tracking. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LLM](https://img.shields.io/badge/-LLM-D97757?style=flat-square) |
-| 🕸️ | **[graph-based-psychometric-analysis](https://github.com/ronitmexson2924/graph-based-psychometric-analysis)** | A **cloud-native personality analysis platform** combining psychometric tests, graph analytics (NetworkX) and AWS serverless. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) |
-| 💼 | **[new-portfolio](https://github.com/ronitmexson2924/new-portfolio)** | The newest version of my personal portfolio, live at **[ronitmexson.xyz](https://ronitmexson.xyz)**. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
+| 🧠 | **[C--](https://github.com/OsirisCanCode/C--)** | My own **statically typed programming language**, with a handwritten lexer, recursive-descent parser, semantic analyzer, tree-walk interpreter, **C99 transpiler** and a web studio to run it. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| 📚 | **[LearnOpto](https://github.com/OsirisCanCode/LearnOpto)** | An **AI study companion** that builds personalized study plans and finds the right resources for you. | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) ![AI](https://img.shields.io/badge/-AI-7F5AF0?style=flat-square) |
+| 🎓 | **[exam-coach-skill](https://github.com/OsirisCanCode/exam-coach-skill)** | A **Claude skill** that turns syllabi, notes and past papers into study plans, with summaries, quizzes and progress tracking. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![LLM](https://img.shields.io/badge/-LLM-D97757?style=flat-square) |
+| 🕸️ | **[graph-based-psychometric-analysis](https://github.com/OsirisCanCode/graph-based-psychometric-analysis)** | A **cloud-native personality analysis platform** combining psychometric tests, graph analytics (NetworkX) and AWS serverless. | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) |
+| 💼 | **[new-portfolio](https://github.com/OsirisCanCode/new-portfolio)** | The newest version of my personal portfolio, live at **[ronitmexson.xyz](https://ronitmexson.xyz)**. | ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) |
 
 <p align="center"><i>⭐ If something here makes you go "huh, neat", a star makes my day.</i></p>
 
@@ -82,11 +82,11 @@ const ronit = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=ronitmexson2924&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170"/>
+  <img src="https://streak-stats.demolab.com/?user=OsirisCanCode&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="170"/>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ronitmexson2924&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=OsirisCanCode&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="95%"/>
 </p>
 
 <!-- Snake animation: appears once the "Generate snake" GitHub Action has run at least once -->
@@ -94,7 +94,7 @@ const ronit = {
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/OsirisCanCode/OsirisCanCode/output/github-snake-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/OsirisCanCode/OsirisCanCode/output/github-snake.svg" />
-    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/OsirisCanCode/OsirisCanCod/output/github-snake-dark.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/OsirisCanCode/OsirisCanCode/output/github-snake-dark.svg" />
   </picture>
 </p>
 
